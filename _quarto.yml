@@ -8,8 +8,8 @@ project:
     - assets/epub-reader.js
 
 book:
-  title: "Quarto Template"
-  author: "Bakti Siregar, M.Sc."
+  title: "Buku Statistika"
+  author: "Ross Kathrin Venerini Teku"
   date: today
   description: "Deskripsi singkat tentang buku"
   cover-image: images/Cover.png
