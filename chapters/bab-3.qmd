@@ -853,3 +853,26 @@ Erlbaum.
 
 • Dokumentasi resmi R: ?t.test, ?qt, ?qqnorm, ?sleep, ?ToothGrowth (dapat diakses lang-
 sung di R/RStudio).
+
+## Interpretasi
+
+1. Pendahuluan
+Bab ini memperkenalkan konteks penggunaan uji hipotesis pada data nyata ketika simpangan baku populasi ($\sigma$) tidak diketahui. Dijelaskan juga tujuan praktikum serta peta alur belajar yang berfokus pada penggunaan base R tanpa perlu memasang paket tambahan.2. Memilih Uji yang Tepat
+Bab ini menyajikan panduan langkah demi langkah untuk menentukan jenis uji statistik berdasarkan jumlah kelompok yang dibandingkan, sifat keterkaitan data (independen atau berpasangan), serta ketersediaan informasi $\sigma$. Secara praktis, uji t menjadi pilihan utama karena $\sigma$ hampir tidak pernah diketahui.
+3. Uji z
+Bab ini mengulas penerapan uji z untuk satu sampel dan dua sampel independen menggunakan fungsi buatan di R. Uji ini hanya berlaku jika $\sigma$ populasi diketahui secara pasti atau ketika ukuran sampel sangat besar sehingga simpangan baku sampel ($s$) dapat menggantikan $\sigma$.
+4. Distribusi t dan Asumsinya
+Bab ini menjelaskan alasan penggunaan distribusi t yang memiliki ekor lebih tebal untuk mengompensasi ketidakpastian penaksiran $\sigma$ pada sampel kecil. Selain itu, dibahas asumsi utama uji t—yaitu independensi dan normalitas data—beserta cara mengeceknya secara visual menggunakan QQ-Plot.
+5. Uji t Satu Sampel
+Bab ini mempraktikkan cara membandingkan rata-rata satu kelompok sampel terhadap sebuah nilai acuan atau target tertentu. Pembahasan mencakup perumusan hipotesis, pemeriksaan asumsi, perhitungan manual, penggunaan fungsi t.test() di R, hingga penarikan kesimpulan.
+6. Uji t Dua Sampel Independen
+Bab ini membahas perbandingan rata-rata antara dua kelompok berbeda yang tidak saling berpasangan, dengan membandingkan metode Pooled dan Welch. Melalui simulasi, dibuktikan bahwa uji Welch jauh lebih aman dijadikan standar bawaan karena tetap akurat meskipun varians dan ukuran kedua kelompok tidak sama, serta dilengkapi perhitungan besar efek (Cohen's d).
+7. Uji t Berpasangan
+Bab ini fokus pada analisis dua pengukuran yang saling terhubung pada subjek yang sama (seperti data sebelum dan sesudah pelatihan). Pengujian dilakukan pada selisih nilainya untuk menghilangkan variasi kemampuan awal antarindividu, sehingga hasilnya jauh lebih peka dibandingkan jika data tersebut keliru dianalisis sebagai sampel independen.
+8. Menafsirkan dan Melaporkan Hasil
+Bab ini membedah struktur output dari fungsi t.test() di R (seperti nilai t, derajat bebas, p-value, dan selang kepercayaan). Diberikan pula standar format penulisan laporan statistik yang lengkap dengan menyertakan nilai statistik uji, selisih rata-rata, selang kepercayaan, serta besar efeknya.
+9. Studi Kasus Komprehensif: Evaluasi Program Pelatihan Analitik
+Bab ini menerapkan ketiga jenis uji t secara bersamaan pada skenario evaluasi program pelatihan karyawan. Kasus ini menunjukkan cara menjawab pertanyaan manajemen yang berbeda-beda—mulai dari pencapaian standar kompetensi, efektivitas pelatihan, hingga perbandingan format belajar daring dan luring—beserta diskusi mengenai keterbatasan desain penelitian.
+10. Latihan Mandiri
+Bab ini berisi serangkaian tugas praktik menggunakan dataset bawaan R (sleep dan ToothGrowth) serta soal evaluasi mandiri (self-check). Tujuannya untuk melatih ketepatan dalam memilih desain uji, memeriksa asumsi normalitas, dan membandingkan dampak kesalahan analisis.11–15. Referensi Praktis, Rangkuman, dan Glosarium
+Bagian penutup ini merangkum daftar kesalahan umum yang sering terjadi dalam pengujian hipotesis, cheat sheet fungsi R yang digunakan sepanjang praktikum, glosarium istilah penting, serta kesimpulan akhir sebagai pengantar menuju materi berikutnya .

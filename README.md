@@ -263,3 +263,4 @@ GitHub Pages akan menerbitkan ulang situs dari folder `docs/` pada branch `main`
 ---
 
 **Catatan proyek:** File bab dan materi yang disertakan merupakan isi yang dipertahankan dari template sumber. README ini menjelaskan penggunaan dan publikasinya; pemeriksaan akhir terhadap seluruh isi dan keberhasilan render tetap perlu dilakukan sebelum buku diumumkan sebagai publikasi final.
+
