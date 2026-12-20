@@ -1,4 +1,4 @@
-# Bab3
+#  Uji z dan Uji t
 
 ## Memilih Uji yang Tepat
 
